@@ -65,6 +65,15 @@ IT Technical Support Engineer
 
 [Repository](https://github.com/cHr1s0Gil/eai-shipment-api)
 
+### XSD Generator
+
+- SAP PO 인터페이스 개발을 위한 XSD 생성 자동화 도구
+- Stack 및 재귀 호출 기반 계층형 XML 구조 생성
+- JDBC Adapter의 Action별 메시지 구조 처리
+- 실무 요구사항을 기반으로 AI 개발 도구 없이 직접 구현
+
+[Repository](https://github.com/cHr1s0Gil/XSD_Generator)
+
 ## Certifications
 
 - 정보처리기사
